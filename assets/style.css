@@ -1,0 +1,68 @@
+/* 주식회사 씨앤 GEO 정적 허브 — 공통 스타일 */
+:root{
+  --navy:#0b2545;
+  --navy-2:#13315c;
+  --ink:#1c2430;
+  --gray:#5b6675;
+  --line:#e3e7ee;
+  --bg:#f7f8fa;
+  --accent:#0a6ed1;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:#fff;color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",Roboto,"Helvetica Neue",Arial,sans-serif;
+  font-size:17px;line-height:1.75;word-break:keep-all;
+}
+.wrap{max-width:940px;margin:0 auto;padding:0 20px}
+header.site{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+header.site img{height:26px;width:auto}
+header.site nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+header.site nav a{color:var(--gray);text-decoration:none}
+header.site nav a:hover,header.site nav a[aria-current="page"]{color:var(--navy);font-weight:600}
+main{padding:44px 0 8px}
+h1{font-size:30px;line-height:1.35;letter-spacing:-.02em;margin:0 0 14px;color:var(--navy)}
+h2{font-size:22px;line-height:1.4;margin:44px 0 12px;color:var(--navy)}
+h3{font-size:18px;margin:26px 0 8px;color:var(--navy-2)}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px;padding-left:20px}
+li{margin:0 0 7px}
+a{color:var(--accent)}
+.lead{font-size:19px;color:#2c3745}
+.identity{border-left:4px solid var(--navy);background:var(--bg);padding:16px 20px;border-radius:0 10px 10px 0;margin:0 0 26px;font-weight:600}
+.kicker{display:inline-block;font-size:13px;letter-spacing:.08em;color:var(--accent);font-weight:700;margin:0 0 10px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:18px 0 8px}
+.card{border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;background:#fff}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0;color:var(--gray);font-size:15.5px;line-height:1.65}
+.card a{display:inline-block;margin-top:10px;font-size:15px;text-decoration:none;font-weight:600}
+table{width:100%;border-collapse:collapse;margin:14px 0 20px;font-size:16px}
+th,td{border-bottom:1px solid var(--line);padding:11px 10px;text-align:left;vertical-align:top}
+th{width:32%;color:var(--navy);font-weight:600;background:var(--bg)}
+.facts{background:var(--bg);border-radius:var(--radius);padding:6px 20px 2px;margin:20px 0}
+.cta{background:var(--navy);color:#fff;border-radius:var(--radius);padding:24px 26px;margin:44px 0 0}
+.cta h2{color:#fff;margin:0 0 8px;font-size:20px}
+.cta p{color:#cfdaea;margin:0 0 6px;font-size:15.5px}
+.cta a{color:#fff;font-weight:700;text-decoration:underline}
+.faq details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0 0 10px;background:#fff}
+.faq summary{cursor:pointer;font-weight:600;color:var(--navy)}
+.faq summary::-webkit-details-marker{display:none}
+.faq details p{margin:12px 0 0;color:#33404f}
+.case-list li{margin-bottom:10px}
+.muted{color:var(--gray);font-size:15px}
+footer.site{margin-top:60px;border-top:1px solid var(--line);background:var(--bg);padding:26px 0 34px;font-size:14.5px;color:var(--gray);line-height:1.7}
+footer.site strong{color:var(--navy)}
+footer.site a{color:var(--gray)}
+.breadcrumb{font-size:14px;color:var(--gray);margin:0 0 18px}
+.breadcrumb a{color:var(--gray);text-decoration:none}
+@media (max-width:640px){
+  body{font-size:16.5px}
+  h1{font-size:25px}
+  h2{font-size:20px}
+  header.site nav{gap:12px;font-size:14px}
+  main{padding:30px 0 4px}
+  th{width:38%}
+}
